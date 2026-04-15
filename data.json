@@ -1,0 +1,56 @@
+{
+  "name": "Abdullah ",
+  "surname": "Halidi",
+  "title": "Bilgisiar mühendiligi öğrencisi",
+  "location": "İstanbul, Türkiye/Kentli",
+  "email": "abdullahhalidi65@gmail.com",
+  "github": "https://github.com/hurye/",
+  "Nesij": "https://netcard0.blogspot.com/p/nesij-blocer.html",
+  "profileImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglhbNjShvKRY0aXob7l0QJfeAXTImXR2U9BWBUeXwuorR9zx0FqMpboambv9py4t5vpcN2oG6smQq4YxFwLQIgBqzSS7019SZ_r4-iavvfFUqN5o7wUSGOauJLm7TvbYQ_i9r2ZjOt0weWhClc53MNbVrXz42zoCptxW7-mwbI4j1sgwG2NLqv6I7zDGJx/s574/myphooooto.jpeg",
+  "about": "Merhaba ben Abdullah Halidi, İstanbul'da yaşayan bir bilgisayar mühendisliği öğrencisiyim. Teknolojiye olan tutkum ve sürekli öğrenme isteğimle, yazılım geliştirme alanında kendimi geliştirmeye çalışıyorum. React, Next.js ve TypeScript gibi modern web teknolojileriyle projeler geliştiriyorum. Amacım, kullanıcı dostu ve etkileyici web uygulamaları oluşturmak. Takım çalışmasına önem veriyorum ve yeni teknolojilere hızlı adapte olabiliyorum.",
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
+    },
+    {
+      "category": "Backend",
+      "items": ["Node.js", "Express", "PostgreSQL", "Prisma"]
+    },
+    {
+      "category": "Tasarım",
+      "items": ["Figma", "Adobe XD", "UI/UX Prensipleri"]
+    },
+    {
+      "category": "Araçlar",
+      "items": ["Git", "Docker", "Vercel", "VS Code"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Nesij ",
+      "description": "Nesij bir arama motoru.",
+      "tech": ["Js", "Html", "css"],
+      "link": "https://netcard0.blogspot.com/p/nesij-blocer.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh66oTHV4LDZzxAOLwSKtB7xiB_dV-LDukKzH2M2HH7c9kFufoRYe77de_5Bg8aXxFKpsklIMfmF4ZHt9GJwy-XLu-Qwgcj2S93BZCT-N_eTd0FlQpyPQNO3eMvUGpFnjbtyuADz5386Xjs62RqyX1ZL8wJ21fQbvfVbFBTlp00xSOJSYk2ySKtUmMcT0tU/s256/nesij%20logo.png"
+    },
+    {
+      "title": "Netavi",
+      "description": "Yapay zeka botu .",
+      "tech": ["Js", "Html", "css"],
+      "link": "https://netcard0.blogspot.com/p/blog-page_10.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvHgWcm8I9YWlnqXWMo2uEkf007m5mkFHnrqnNMveiglAMfRimCdlzhlgBIr5MEMiwHOkSSiKlS-b3-3jWSoYnuJgjpqrl0KqioQK7-AVXJfbjrTo5ftwEDzwKBkVlqgGVaZE60cX7yRozX23BBm66-cG1dWDdwwXaBpcnXxNZm3KLmGbu8-mVJzUVyZ5r/s256/netaviaiicon.png"
+    },
+    {
+      "title": "Net App Box",
+      "description": "App box.",
+      "tech": ["TypeScript", "Node.js", "MongoDB"],
+      "link": "https://netstore1212.blogspot.com/",
+      "image": "  https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWyrisYYx3KO0ray3ixR3H-LnEEnoUhOurE4sJiQgoaLE1jNSJkI8BUYYGEuR0b-EvniyG3KJXsX5dmVpnCcuFOEh_2ZCd8SGF6ZJ1zJj1uwSzeLPjbsWnYjQFL8vFjBuf6OJzhWCxTmKfxf4h1e-iJrYNhJFeWCaGWxSV4L2I_QXxAoY5mwX8X2BiaSCH/s501/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86.png"
+    }
+  ],
+  "contact": {
+    "heading": "İletişime Geçin",
+    "description": "https://wa.me/905376833115."
+  }
+}
